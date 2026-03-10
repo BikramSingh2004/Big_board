@@ -1,0 +1,36 @@
+// data/players.js
+// Top 30 prospects — EssentiallySports Big Board (2026 NFL Draft)
+// Curated by Tony Pauline. See parsing_notes.md for assumptions.
+
+export const players = [
+  { id: 1,  rank: 1,  name: "Shedeur Sanders",     position: "QB",   school: "Colorado" },
+  { id: 2,  rank: 2,  name: "Travis Hunter",       position: "CB",   school: "Colorado" },
+  { id: 3,  rank: 3,  name: "Cam Ward",            position: "QB",   school: "Miami" },
+  { id: 4,  rank: 4,  name: "Abdul Carter",        position: "EDGE", school: "Penn State" },
+  { id: 5,  rank: 5,  name: "Tetairoa McMillan",   position: "WR",   school: "Arizona" },
+  { id: 6,  rank: 6,  name: "Mason Graham",        position: "DT",   school: "Michigan" },
+  { id: 7,  rank: 7,  name: "Will Johnson",        position: "CB",   school: "Michigan" },
+  { id: 8,  rank: 8,  name: "Kelvin Banks Jr.",    position: "OT",   school: "Texas" },
+  { id: 9,  rank: 9,  name: "Luther Burden III",   position: "WR",   school: "Missouri" },
+  { id: 10, rank: 10, name: "Mykel Williams",      position: "EDGE", school: "Georgia" },
+  { id: 11, rank: 11, name: "Will Campbell",       position: "OT",   school: "LSU" },
+  { id: 12, rank: 12, name: "Ashton Jeanty",       position: "RB",   school: "Boise State" },
+  { id: 13, rank: 13, name: "James Pearce Jr.",    position: "EDGE", school: "Tennessee" },
+  { id: 14, rank: 14, name: "Jalon Walker",        position: "LB",   school: "Georgia" },
+  { id: 15, rank: 15, name: "Tyler Warren",        position: "TE",   school: "Penn State" },
+  { id: 16, rank: 16, name: "Malaki Starks",       position: "S",    school: "Georgia" },
+  { id: 17, rank: 17, name: "Nick Scourton",       position: "EDGE", school: "Texas A&M" },
+  { id: 18, rank: 18, name: "Emeka Egbuka",        position: "WR",   school: "Ohio State" },
+  { id: 19, rank: 19, name: "Benjamin Morrison",   position: "CB",   school: "Notre Dame" },
+  { id: 20, rank: 20, name: "Derrick Harmon",      position: "DT",   school: "Oregon" },
+  { id: 21, rank: 21, name: "Colston Loveland",    position: "TE",   school: "Michigan" },
+  { id: 22, rank: 22, name: "Josh Simmons",        position: "OT",   school: "Ohio State" },
+  { id: 23, rank: 23, name: "Tyleik Williams",     position: "DT",   school: "Ohio State" },
+  { id: 24, rank: 24, name: "Elic Ayomanor",       position: "WR",   school: "Stanford" },
+  { id: 25, rank: 25, name: "Shemar Stewart",      position: "EDGE", school: "Texas A&M" },
+  { id: 26, rank: 26, name: "Donovan Jackson",     position: "OG",   school: "Ohio State" },
+  { id: 27, rank: 27, name: "Kenneth Grant",       position: "DT",   school: "Michigan" },
+  { id: 28, rank: 28, name: "Wyatt Milum",         position: "OT",   school: "West Virginia" },
+  { id: 29, rank: 29, name: "Omarion Hampton",     position: "RB",   school: "North Carolina" },
+  { id: 30, rank: 30, name: "Shavon Revel Jr.",    position: "CB",   school: "East Carolina" },
+];
