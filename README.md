@@ -122,7 +122,7 @@ Frontend → POST /api/ai-pick → Gemini API (retry ×2) → JSON response
 
 ## Loom Walkthrough
 
-> [Placeholder: Add Loom link here]
+> [[Placeholder: Add Loom link here]](https://www.loom.com/share/dbbd2466828e4576aea28ac5d5ef2a76)
 
 ---
 
